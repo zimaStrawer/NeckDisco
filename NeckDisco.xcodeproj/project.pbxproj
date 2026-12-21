@@ -1,0 +1,301 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000000000000000000000C8 /* NeckDiscoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* NeckDiscoApp.swift */; };
+		0000000000000000000000C9 /* SessionPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* SessionPath.swift */; };
+		0000000000000000000000CA /* SpatialAudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* SpatialAudioService.swift */; };
+		0000000000000000000000CB /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* TrainingSession.swift */; };
+		0000000000000000000000CC /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* TrainingView.swift */; };
+		0000000000000000000000CD /* TrainingHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000078 /* TrainingHome.swift */; };
+		0000000000000000000000CE /* HomeCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007B /* HomeCatalog.swift */; };
+		0000000000000000000000D0 /* AudioDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000087 /* AudioDetailView.swift */; };
+		0000000000000000000000D1 /* AudioTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000088 /* AudioTheme.swift */; };
+		0000000000000000000000D2 /* Resources/dream-culture.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006E /* Resources/dream-culture.m4a */; };
+		0000000000000000000000DD /* Resources/meditation-impromptu-01.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000084 /* Resources/meditation-impromptu-01.m4a */; };
+		0000000000000000000000DE /* Resources/floating-cities.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000085 /* Resources/floating-cities.m4a */; };
+		0000000000000000000000DF /* Resources/clean-soul.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000086 /* Resources/clean-soul.m4a */; };
+		0000000000000000000000E0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000089 /* Assets.xcassets */; };
+		0000000000000000000000E1 /* RelaxationHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008A /* RelaxationHistory.swift */; };
+		0000000000000000000000E2 /* RelaxationProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008B /* RelaxationProfile.swift */; };
+		0000000000000000000000E3 /* ContentPageLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008C /* ContentPageLayout.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000064 /* NeckDiscoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeckDiscoApp.swift; sourceTree = "<group>"; };
+		000000000000000000000065 /* SessionPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPath.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* SpatialAudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialAudioService.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* TrainingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSession.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		00000000000000000000006E /* Resources/dream-culture.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = "Resources/dream-culture.m4a"; sourceTree = "<group>"; };
+		00000000000000000000006F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000070 /* NeckDisco.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = NeckDisco.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000071 /* design.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = design.md; sourceTree = "<group>"; };
+		000000000000000000000072 /* 01-AirPods头部姿态与方向匹配.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "01-AirPods头部姿态与方向匹配.md"; sourceTree = "<group>"; };
+		000000000000000000000073 /* 02-空间音频生成与实时渲染.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "02-空间音频生成与实时渲染.md"; sourceTree = "<group>"; };
+		000000000000000000000074 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
+		000000000000000000000076 /* NeckDisco.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NeckDisco.entitlements; sourceTree = "<group>"; };
+		000000000000000000000077 /* product.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = product.md; sourceTree = "<group>"; };
+		000000000000000000000078 /* TrainingHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingHome.swift; sourceTree = "<group>"; };
+		00000000000000000000007B /* HomeCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCatalog.swift; sourceTree = "<group>"; };
+		000000000000000000000084 /* Resources/meditation-impromptu-01.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = "Resources/meditation-impromptu-01.m4a"; sourceTree = "<group>"; };
+		000000000000000000000085 /* Resources/floating-cities.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = "Resources/floating-cities.m4a"; sourceTree = "<group>"; };
+		000000000000000000000086 /* Resources/clean-soul.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = "Resources/clean-soul.m4a"; sourceTree = "<group>"; };
+		000000000000000000000087 /* AudioDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioDetailView.swift; sourceTree = "<group>"; };
+		000000000000000000000088 /* AudioTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioTheme.swift; sourceTree = "<group>"; };
+		000000000000000000000089 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00000000000000000000008A /* RelaxationHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelaxationHistory.swift; sourceTree = "<group>"; };
+		00000000000000000000008B /* RelaxationProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelaxationProfile.swift; sourceTree = "<group>"; };
+		00000000000000000000008C /* ContentPageLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentPageLayout.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000002 /* NeckDisco */,
+				000000000000000000000004 /* docs */,
+				000000000000000000000074 /* AGENTS.md */,
+				000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 /* NeckDisco */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000064 /* NeckDiscoApp.swift */,
+				000000000000000000000065 /* SessionPath.swift */,
+				000000000000000000000066 /* SpatialAudioService.swift */,
+				000000000000000000000067 /* TrainingSession.swift */,
+				000000000000000000000068 /* TrainingView.swift */,
+				000000000000000000000078 /* TrainingHome.swift */,
+				00000000000000000000006E /* Resources/dream-culture.m4a */,
+				00000000000000000000006F /* Info.plist */,
+				000000000000000000000076 /* NeckDisco.entitlements */,
+				00000000000000000000007B /* HomeCatalog.swift */,
+				000000000000000000000084 /* Resources/meditation-impromptu-01.m4a */,
+				000000000000000000000085 /* Resources/floating-cities.m4a */,
+				000000000000000000000086 /* Resources/clean-soul.m4a */,
+				000000000000000000000087 /* AudioDetailView.swift */,
+				000000000000000000000088 /* AudioTheme.swift */,
+				000000000000000000000089 /* Assets.xcassets */,
+				00000000000000000000008A /* RelaxationHistory.swift */,
+				00000000000000000000008B /* RelaxationProfile.swift */,
+				00000000000000000000008C /* ContentPageLayout.swift */,
+			);
+			path = NeckDisco;
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000070 /* NeckDisco.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000077 /* product.md */,
+				000000000000000000000071 /* design.md */,
+				000000000000000000000072 /* 01-AirPods头部姿态与方向匹配.md */,
+				000000000000000000000073 /* 02-空间音频生成与实时渲染.md */,
+			);
+			path = docs;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000014 /* NeckDisco */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000001F /* Build configuration list for PBXNativeTarget "NeckDisco" */;
+			buildPhases = (
+				00000000000000000000000A /* Sources */,
+				00000000000000000000000C /* Frameworks */,
+				00000000000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NeckDisco;
+			productName = NeckDisco;
+			productReference = 000000000000000000000070 /* NeckDisco.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000015 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 00000000000000000000001E /* Build configuration list for PBXProject "NeckDisco" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000001;
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000014 /* NeckDisco */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000D2 /* Resources/dream-culture.m4a in Resources */,
+				0000000000000000000000DD /* Resources/meditation-impromptu-01.m4a in Resources */,
+				0000000000000000000000DE /* Resources/floating-cities.m4a in Resources */,
+				0000000000000000000000DF /* Resources/clean-soul.m4a in Resources */,
+				0000000000000000000000E0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000C8 /* NeckDiscoApp.swift in Sources */,
+				0000000000000000000000C9 /* SessionPath.swift in Sources */,
+				0000000000000000000000CA /* SpatialAudioService.swift in Sources */,
+				0000000000000000000000CB /* TrainingSession.swift in Sources */,
+				0000000000000000000000CC /* TrainingView.swift in Sources */,
+				0000000000000000000000CD /* TrainingHome.swift in Sources */,
+				0000000000000000000000CE /* HomeCatalog.swift in Sources */,
+				0000000000000000000000D0 /* AudioDetailView.swift in Sources */,
+				0000000000000000000000D1 /* AudioTheme.swift in Sources */,
+				0000000000000000000000E1 /* RelaxationHistory.swift in Sources */,
+				0000000000000000000000E2 /* RelaxationProfile.swift in Sources */,
+				0000000000000000000000E3 /* ContentPageLayout.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000029 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000002A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NeckDisco/NeckDisco.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LA84SDC3JB;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NeckDisco/Info.plist;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daoma.neckdisco;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS[sdk=iphoneos*]" = "$(inherited) NECKDISCO_MANUAL_HEAD_TRACKING";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000002B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NeckDisco/NeckDisco.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NeckDisco/Info.plist;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daoma.neckdisco;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000001E /* Build configuration list for PBXProject "NeckDisco" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000028 /* Debug */,
+				000000000000000000000029 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000001F /* Build configuration list for PBXNativeTarget "NeckDisco" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002A /* Debug */,
+				00000000000000000000002B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000015 /* Project object */;
+}
