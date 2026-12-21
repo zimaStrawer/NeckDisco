@@ -30,6 +30,10 @@
 
 ### 在 iPhone 上体验 AirPods 头部追踪
 
+**头部追踪需要耳机通过陀螺仪等运动传感器提供姿态数据。** Apple 列出的动态头部追踪型号包括 **AirPods 3、AirPods 4（含主动降噪款）、AirPods 5、AirPods Pro 系列和 AirPods Max 系列**。NeckDisco 连接后会通过 Core Motion 检查耳机姿态数据是否可用。[Apple 支持的型号](https://support.apple.com/zh-cn/guide/airpods/dev00eb7e0a3/web) · [Core Motion 耳机姿态检测](https://developer.apple.com/documentation/coremotion/cmheadphonemotionmanager)
+
+使用 AirPods 1、AirPods 2 或其他无法提供姿态数据的耳机时，仍可播放曲目和查看屏幕上的方向提示。
+
 1. 将运行 iOS 26.0 或更高版本的 iPhone 连接到 Mac，按提示配对并开启开发者模式。
 2. 在 `NeckDisco` target 的 **Signing & Capabilities** 中选择自己的 **Team**。首次使用可在 **Xcode → Settings → Apple Accounts** 登录后选择 **Personal Team**。如果 Bundle Identifier 不可用，换成自己的唯一标识。然后在工具栏选中 iPhone，按 `⌘R` 安装并运行。参见 [Apple 的 Xcode 运行指南](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices)。
 3. 戴上支持头部姿态的 AirPods，点「开始放松」，允许「运动与健身」访问，然后按提示面向正前方完成校准。

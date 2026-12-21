@@ -30,6 +30,10 @@ NeckDisco uses spatial audio to guide posture during short relaxation exercises.
 
 ### On an iPhone with AirPods head tracking
 
+**Head tracking requires the headphones to provide head pose data from motion sensors such as a gyroscope.** Apple lists **AirPods 3, AirPods 4 (including the Active Noise Cancellation model), AirPods 5, AirPods Pro, and AirPods Max** as supporting dynamic head tracking. NeckDisco uses Core Motion to check whether pose data is available after you connect. [Apple’s compatible models](https://support.apple.com/en-euro/guide/airpods/dev00eb7e0a3/27/web/27) · [Core Motion headphone motion detection](https://developer.apple.com/documentation/coremotion/cmheadphonemotionmanager)
+
+AirPods 1, AirPods 2, and other headphones that cannot provide head pose data can still play tracks while the app shows direction cues on screen.
+
 1. Connect an iPhone running iOS 26.0 or later to your Mac. Follow the prompts to pair the device and turn on Developer Mode.
 2. In the `NeckDisco` target’s **Signing & Capabilities** settings, select your **Team**. If you’re setting up signing for the first time, sign in under **Xcode → Settings → Apple Accounts** and select your **Personal Team**. If the bundle identifier is unavailable, use a unique one. Select your iPhone in the toolbar and press `⌘R` to install and run the app. See [Apple’s Xcode run guide](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices).
 3. Put on AirPods that support headphone motion, tap **开始放松** (Start), grant Motion & Fitness access, and face straight ahead as prompted to calibrate.
