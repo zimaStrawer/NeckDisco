@@ -1,4 +1,20 @@
-# NeckDisco
+<div align="center">
+
+<img src="./docs/assets/readme-hero.jpg" alt="NeckDisco · 跟着空间音频放松肩颈。右侧是四向寻声播放页。" width="100%" />
+
+<p>
+<a href="./README.md"><strong>简体中文</strong></a> · <a href="./README.en.md">English</a>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Platform-iOS%2026%2B-28636C?style=flat-square" alt="Platform: iOS 26+" /> &nbsp;
+<img src="https://img.shields.io/badge/UI-SwiftUI-2D5771?style=flat-square" alt="UI: SwiftUI" /> &nbsp;
+<img src="https://img.shields.io/badge/Audio-Spatial%20Audio-2B6456?style=flat-square" alt="Audio: Spatial Audio" />
+</p>
+
+</div>
+
+## 项目概述
 
 NeckDisco 是一款为工位短休设计的 iOS 应用。戴上兼容的 AirPods，面向正前方完成校准，再跟着在上、右、下、左之间移动的空间声源轻轻活动肩颈。跟上声源时，应用会播放一声短提示音。
 
