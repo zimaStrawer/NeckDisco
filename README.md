@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./docs/assets/readme-hero.jpg" alt="NeckDisco · 跟着空间音频放松肩颈。右侧是四向寻声播放页。" width="100%" />
+<img src="./docs/assets/readme-hero.png" alt="NeckDisco 作品集封面，中央的手机显示四向寻声播放页。" width="100%" />
 
 <p>
 <a href="./README.md"><strong>简体中文</strong></a> · <a href="./README.en.md">English</a>

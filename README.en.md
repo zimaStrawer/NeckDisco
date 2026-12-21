@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./docs/assets/readme-hero.jpg" alt="NeckDisco · Relax your neck and shoulders with spatial audio. The four-direction player appears on the right." width="100%" />
+<img src="./docs/assets/readme-hero.png" alt="NeckDisco portfolio cover showing the four-direction spatial audio player on a phone." width="100%" />
 
 <p>
 <a href="./README.md">简体中文</a> · <a href="./README.en.md"><strong>English</strong></a>
