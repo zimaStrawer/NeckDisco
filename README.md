@@ -12,33 +12,33 @@
 <img src="https://img.shields.io/badge/Audio-Spatial%20Audio-2B6456?style=flat-square" alt="Audio: Spatial Audio" />
 </p>
 
+<p><a href="https://github.com/zimaStrawer/NeckDisco/archive/refs/heads/main.zip"><strong>下载工程 ZIP</strong></a></p>
+
 </div>
 
 ## 项目概述
 
-NeckDisco 是一款为工位短休设计的 iOS 应用。戴上兼容的 AirPods，面向正前方完成校准，再跟着在上、右、下、左之间移动的空间声源轻轻活动肩颈。跟上声源时，应用会播放一声短提示音。
+基于空间音频技术打造的垂直类碎片化放松工具，对用户放松训练过程中的姿势进行引导，旨在缓解用户久坐肩颈不适、视觉疲劳与情绪焦虑。
+
+## 本地体验
+
+### 在 Mac 上用模拟器体验
+
+1. 点击上方「下载工程 ZIP」，解压后用 Xcode 打开 `NeckDisco.xcodeproj`。建议使用 Xcode 27.2。
+2. 在 Xcode 工具栏选择 `NeckDisco` scheme 和一个 iPhone 模拟器，按 `⌘R` 运行。若列表里没有模拟器，按 Xcode 提示安装 iOS 模拟器运行环境。
+3. 在 App 中进入「今日声场 → 极光回声 → 开始放松」，即可试听音乐、查看四向声源提示和点阵球。
+
+### 在 iPhone 上体验 AirPods 头部追踪
+
+1. 将运行 iOS 26.0 或更高版本的 iPhone 连接到 Mac，按提示配对并开启开发者模式。
+2. 在 `NeckDisco` target 的 **Signing & Capabilities** 中选择自己的 **Team**。首次使用可在 **Xcode → Settings → Apple Accounts** 登录后选择 **Personal Team**。如果 Bundle Identifier 不可用，换成自己的唯一标识。然后在工具栏选中 iPhone，按 `⌘R` 安装并运行。参见 [Apple 的 Xcode 运行指南](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices)。
+3. 戴上支持头部姿态的 AirPods，点「开始放松」，允许「运动与健身」访问，然后按提示面向正前方完成校准。
 
 ## 核心体验
 
 - 在「今日声场」和「日常间奏」选择曲目，开始四向寻声练习，或试听单个方向。
 - 用点阵球、方向高亮和头部角度读数查看练习状态。兼容耳机的姿态通过 CoreMotion 读取，声源通过 AVAudioEngine 实时渲染。
 - 在「我的」查看本机保存的练习时长、历史记录与收藏。
-
-## 运行项目
-
-1. 使用 Xcode 27.2 打开 `NeckDisco.xcodeproj`，选择 `NeckDisco` scheme。最低部署版本为 iOS 26.0。
-2. 选择 iOS 模拟器并运行，可浏览界面与播放音频。
-3. 在 iPhone 上运行时，在 Xcode 的 Signing & Capabilities 中选择自己的开发团队，并按需调整 Bundle Identifier。连接支持头部姿态的 AirPods，按应用提示授予运动权限并完成校准。
-
-模拟器构建和姿态匹配逻辑检查已通过。系统自动头追与 CoreMotion 的参考方向是否一致，以及上下方向的听辨效果，仍待真机验收。
-
-以下命令可在 macOS 上运行姿态匹配检查。
-
-```sh
-check_dir=$(mktemp -d -t neckdisco-alignment)
-swiftc NeckDisco/SessionPath.swift Tests/AlignmentChecks.swift -o "$check_dir/alignment-checks" \
-  && "$check_dir/alignment-checks"
-```
 
 ## 项目文档
 

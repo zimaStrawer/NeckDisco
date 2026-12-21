@@ -12,33 +12,33 @@
 <img src="https://img.shields.io/badge/Audio-Spatial%20Audio-2B6456?style=flat-square" alt="Audio: Spatial Audio" />
 </p>
 
+<p><a href="https://github.com/zimaStrawer/NeckDisco/archive/refs/heads/main.zip"><strong>Download Project ZIP</strong></a></p>
+
 </div>
 
 ## About NeckDisco
 
-NeckDisco is an iOS app designed for short desk breaks. Put on compatible AirPods and face forward to calibrate. Then gently move your head and neck as a spatial sound moves up, right, down, and left. A short tone confirms when you turn toward the sound.
+NeckDisco uses spatial audio to guide posture during short relaxation exercises. It aims to ease neck and shoulder discomfort, eye strain, and anxiety associated with sitting for long periods.
+
+## Try it locally
+
+### On a Mac with Simulator
+
+1. Click **Download Project ZIP** above, unzip it, and open `NeckDisco.xcodeproj` in Xcode. Xcode 27.2 is recommended.
+2. In the Xcode toolbar, select the `NeckDisco` scheme and an iPhone simulator, then press `⌘R`. If no simulator is listed, follow Xcode’s prompt to install an iOS simulator runtime.
+3. In the app, go to **今日声场** (Today’s soundscapes) → **极光回声** (Aurora Echo) → **开始放松** (Start) to hear the music and see the four-direction cues and dot sphere.
+
+### On an iPhone with AirPods head tracking
+
+1. Connect an iPhone running iOS 26.0 or later to your Mac. Follow the prompts to pair the device and turn on Developer Mode.
+2. In the `NeckDisco` target’s **Signing & Capabilities** settings, select your **Team**. If you’re setting up signing for the first time, sign in under **Xcode → Settings → Apple Accounts** and select your **Personal Team**. If the bundle identifier is unavailable, use a unique one. Select your iPhone in the toolbar and press `⌘R` to install and run the app. See [Apple’s Xcode run guide](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices).
+3. Put on AirPods that support headphone motion, tap **开始放松** (Start), grant Motion & Fitness access, and face straight ahead as prompted to calibrate.
 
 ## What you can do
 
 - Pick a track for a four-direction exercise or preview one direction at a time.
 - Follow the dot sphere, highlighted directions, and head angle readouts. Core Motion reads head pose from compatible AirPods, and AVAudioEngine renders the sound source in real time.
 - Review your practice time, history, and favorites. The app stores them on your device.
-
-## Run the project
-
-1. Open `NeckDisco.xcodeproj` in Xcode 27.2 and select the `NeckDisco` scheme. The minimum deployment target is iOS 26.0.
-2. Run on an iOS simulator to explore the interface and play audio.
-3. To run on an iPhone, select your development team in Signing & Capabilities and change the bundle identifier if needed. Connect AirPods that support headphone motion, grant Motion & Fitness access when prompted, and follow the calibration instructions.
-
-The simulator build and head-pose alignment checks have passed. Device testing is still needed to confirm that system audio head tracking and Core Motion use consistent reference directions and that listeners can distinguish sounds above and below them.
-
-Run the alignment checks on macOS with the following commands.
-
-```sh
-check_dir=$(mktemp -d -t neckdisco-alignment)
-swiftc NeckDisco/SessionPath.swift Tests/AlignmentChecks.swift -o "$check_dir/alignment-checks" \
-  && "$check_dir/alignment-checks"
-```
 
 ## Project documentation in Chinese
 
